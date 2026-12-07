@@ -61,7 +61,7 @@ def count_student_slots_for_day(bookings, student_id, day):
     for b in bookings:
         if b["student_id"] == student_id and b["day"] == day:
             count += 1
-    return count
+    return count 
 
 def find_next_free_slot(bookings, day, start_slot):
     for s in range(start_slot + 1, len(SLOTS) + 1):
